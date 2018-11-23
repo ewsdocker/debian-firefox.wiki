@@ -34,10 +34,11 @@ ____
            ewsdocker/debian-firefox:9.5.10 lms-setup  
 
 ____  
+## Usage
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
 
 <ul>
-<table border=1>
+<table>
  <thead>
   <tr>
    <th>Container Volume</th>
@@ -63,10 +64,12 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
  </tbody>
 </table>
-</ul>
+</ul>  
+
 The following table shows the setting of container value(s):  
+
 <ul>
-<table border=1>
+<table>
  <thead>
   <tr>
    <th>Container Variable</th>
