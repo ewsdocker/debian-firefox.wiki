@@ -13,33 +13,29 @@ ____
       <th>&nbsp;Docker Tag&nbsp;</th>
       <th>&nbsp;Git Version&nbsp;</th>
       <th>&nbsp;Firefox Version&nbsp;</th>
-      <th>&nbsp;debian-openjre&nbsp;</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <th colspan=4><br>Newest Version<br><br></th>
+      <th colspan=3><br>Newest Version<br><br></th>
     </tr>
     <tr>
       <th><b>latest</b></th>
       <th>9.5.0</th>
       <th>60.3.0</th>
-      <th>9.5.9</th>
     </tr>
     <tr>
       <th><b>9.5.0</b></th>
       <th>9.5.0</th>
       <th>60.3.0</th>
-      <th>9.5.9</th>
     </tr>
     <tr>
-      <th colspan=4><br>Edge<br><br></th>
+      <th colspan=3><br>Edge<br><br></th>
     </tr>
     <tr>
       <th><b>edge</b></th>
       <th>9.5.1</th>
       <th>60.3.0</th>
-      <th>9.5.9</th>
     </tr>
   </tbody>
 </table>  
