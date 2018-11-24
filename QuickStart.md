@@ -7,23 +7,20 @@ ____
 **NOTE**: The Docker command provided in this quick start is given as an example
 and parameters should be adjusted to your need.
 
-Install the debian-firefox docker container with the following command:
+Install the debian-firefox docker container and configure the docker host with the following command:
 ```
-docker run --shm-size 800m \
+docker run --rm \
            -e LMS_BASE="${HOME}/.local" \
            -e LMSBUILD_VERSION="latest"\
            -v ${HOME}/bin:/userbin \
            -v ${HOME}/.local:/usrlocal \
            -v ${HOME}/.config/docker:/conf \
            -v ${HOME}/.config/docker/debian-firefox-latest:/root \
-           --name=debian-firefox-latest \
+           --name=debian-firefox-latest-setup \
        ewsdocker/debian-firefox lms-setup
 ```
 
-Where:
-  - `/docker/appdata/firefox`: This is where the application stores its configuration, log and any files needing persistency.
-
-Browse to `http://your-host-ip:5800` to access the Firefox GUI.
+The install script (above) needs to be run only once each time a new debian-firefox docker container has been installed or updated.  These steps will ensure that the required files folders exist.  They will not remove or modify any existing data.  
 
 **ewsdocker/debian-firefox:latest**  
   
