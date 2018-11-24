@@ -2,7 +2,7 @@
 The information on this page has been designed to get the debian-firefox:<version> container built as quickly as possible.  
 
 ____  
-### Installing debian-firefox 9.5.0  
+### Installing debian-firefox  
 
 **NOTE**: The Docker command provided in this quick start is given as an example
 and parameters should be adjusted to your need.
@@ -88,7 +88,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
 </ul>  
 
 ____  
-## Running debian-firefox 9.5.0  
+## Running debian-firefox  
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:  
 
  - the user-defined executable scripts have been copied to ~/bin;  
