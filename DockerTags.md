@@ -1,7 +1,7 @@
 ## Docker Tags  
 ____  
 
-**debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides Firefox in a Docker image.  
+**debian-firefox** is built upon [debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides Firefox in a Docker image.  
 
 ### Docker Tag History  
 

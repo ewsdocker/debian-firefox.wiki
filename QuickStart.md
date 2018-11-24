@@ -179,6 +179,7 @@ The debian-firefox image is based on the [debian-openjre](https://github.com/ews
                -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /dev/shm:/dev/shm \
                
 
 Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
