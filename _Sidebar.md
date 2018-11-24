@@ -2,7 +2,8 @@
 
 [Home](https://github.com/ewsdocker/debian-firefox/wiki)  
 
-[Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)  
+[Quick Start Latest](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)  
+[Quick Start 9.5.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)  
 [Command-line Interface](https://github.com/ewsdocker/debian-firefox/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-firefox/wiki/DockerTags)  
 
