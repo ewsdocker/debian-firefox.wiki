@@ -153,8 +153,6 @@ Assuming the values shown above, the following table shows the mapping of the _d
 </table>  
 </ul>  
 
-<a name="presist"></a>  
-
 ### Persistence  
 
 In order to persist the Firefox application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
@@ -163,14 +161,14 @@ In order to persist the Firefox application state, a location on the docker _hos
 
 Since the information is stored in the docker _container_ /root directory, this statement maps the user's ~/.config/docker/debian-firefox-9.5.0 docker _host_ directory to the /root directory in the docker _container_.  
 
-### <a name="timestamps"></a>Timestamps  
+### Timestamps  
 
 It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
 
     -v /etc/localtime:/etc/localtime:ro  
 
 
-### <a name="x11-server"></a>X11 Server  
+### X11 Server  
 
 The debian-firefox image is based on the [debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki) and the [debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker images. These docker images provide the X11-Server stack and several GUI system elements.  The X11-Server stack is configured in the _docker run_ command as follows:
 
