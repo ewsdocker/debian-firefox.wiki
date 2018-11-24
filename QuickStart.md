@@ -4,11 +4,27 @@ The information on this page has been designed to get the debian-firefox contain
 ____  
 ### Installing debian-firefox  
 
-The following scripts will download the selected **ewsdocker/debian-firefox** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s). This makes it possible to run **ewsdocker/debian-firefox** from a menu icon in the **Internet** category.  
+**NOTE**: The Docker command provided in this quick start is given as an example
+and parameters should be adjusted to your need.
 
-The _default_ values will install all directories and contents in the **docker host** user's home directory. Refer to [Mapping docker host resources to the docker container](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart#mapping), below.  
+Install the debian-firefox docker container with the following command:
+```
+docker run --shm-size 800m \
+           -e LMS_BASE="${HOME}/.local" \
+           -e LMSBUILD_VERSION="latest"\
+           -v ${HOME}/bin:/userbin \
+           -v ${HOME}/.local:/usrlocal \
+           -v ${HOME}/.config/docker:/conf \
+           -v ${HOME}/.config/docker/debian-firefox-latest:/root \
+           --name=debian-firefox-latest \
+       ewsdocker/debian-firefox lms-setup
+```
 
-____  
+Where:
+  - `/docker/appdata/firefox`: This is where the application stores its configuration, log and any files needing persistency.
+
+Browse to `http://your-host-ip:5800` to access the Firefox GUI.
+
 **ewsdocker/debian-firefox:latest**  
   
     docker run --rm \
@@ -22,19 +38,45 @@ ____
        ewsdocker/debian-firefox lms-setup  
 
 ____  
-**ewsdocker/debian-firefox:9.5.10**
+**ewsdocker/debian-firefox:9.5.0**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-firefox-9.5.10:/root \
-               --name=debian-firefox-9.5.10 \
-           ewsdocker/debian-firefox:9.5.10 lms-setup  
+               -v ${HOME}/.config/docker/debian-firefox-9.5.0:/root \
+               --name=debian-firefox-9.5.0 \
+           ewsdocker/debian-firefox:9.5.0 lms-setup  
 
 ____  
 ## Usage
+The following table shows the setting of container value(s):  
+
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Variable</th>
+   <th>Suggested value</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td valign="top">&nbsp;<b>LMS_BASE</b>&nbsp;</td>
+   <td>&nbsp;set to same value as /usrlocal<br>
+       &nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
+  </tr>
+  <tr>
+   <td valign="top">&nbsp;<b>LMSBUILD_VERSION</b>&nbsp;</td>
+   <td>&nbsp;(<b>OPTIONAL</b>)<br>
+       &nbsp;&nbsp;set to same value as /usrlocal<br>
+       &nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
+  </tr>
+ </tbody>
+</table>
+</ul>  
+
 Assuming the values shown above, the following table shows the mapping of the _docker host directories_ to the corresponding _container volumes_:
 
 <ul>
@@ -60,33 +102,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr>
    <td>/root</td>
-   <td>~/.config/docker/debian-firefox-9.5.10
-  </tr>
- </tbody>
-</table>
-</ul>  
-
-The following table shows the setting of container value(s):  
-
-<ul>
-<table>
- <thead>
-  <tr>
-   <th>Container Variable</th>
-   <th>Suggested value</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-   <td valign="top">&nbsp;<b>LMS_BASE</b>&nbsp;</td>
-   <td>&nbsp;set to same value as /usrlocal<br>
-       &nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
-  </tr>
-  <tr>
-   <td valign="top">&nbsp;<b>LMSBUILD_VERSION</b>&nbsp;</td>
-   <td>&nbsp;(<b>OPTIONAL</b>)<br>
-       &nbsp;&nbsp;set to same value as /usrlocal<br>
-       &nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
+   <td>~/.config/docker/debian-firefox-9.5.0
   </tr>
  </tbody>
 </table>
@@ -115,17 +131,17 @@ ____
        ewsdocker/debian-firefox
 
 _____  
-**ewsdocker/debian-firefox:9.5.10**
+**ewsdocker/debian-firefox:9.5.0**
   
     docker run -v /etc/localtime:/etc/localtime:ro \
            -e DISPLAY=unix${DISPLAY} \
            -v /tmp/.X11-unix:/tmp/.X11-unix \
            -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
            -v ${HOME}/source:/source \
-           -v ${HOME}/.config/docker/debian-firefox-9.5.10/workspace:/workspace \
-           -v ${HOME}/.config/docker/debian-firefox-9.5.10:/root \
-           --name=debian-firefox-9.5.10 \
-       ewsdocker/debian-firefox:9.5.10  
+           -v ${HOME}/.config/docker/debian-firefox-9.5.0/workspace:/workspace \
+           -v ${HOME}/.config/docker/debian-firefox-9.5.0:/root \
+           --name=debian-firefox-9.5.0 \
+       ewsdocker/debian-firefox:9.5.0  
 
 ____  
 #### <a name="mapping"></a>Mapping docker host resources to the docker container  
