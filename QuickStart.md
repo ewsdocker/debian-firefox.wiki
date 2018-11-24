@@ -63,26 +63,26 @@ Assuming the values shown above, the following table shows the mapping of the _d
  </thead>
  <tbody>
   <tr>
-   <td>/userbin</td>
+   <td valign=top>/userbin</td>
    <td>Storage for user-defined scripts.</td>
-   <td>~/bin</td>
+   <td valign=top>~/bin</td>
   </tr>
   <tr>
-   <td>/usrlocal</td>
+   <td valign=top>/usrlocal</td>
    <td>Defines the path to the user's <i>local</i> folder. This defines where the
        the standard folder <i>/usr/local</i> in the container is located on the
        docker host.</td>
-   <td>~/.local</td>
+   <td valign=top>~/.local</td>
   </tr>
   <tr>
-   <td>/conf</td>
+   <td valign=top>/conf</td>
    <td>Location of the ewsdocker persistent configuration files on the docker host.
-   <td>~/.config/docker</td>
+   <td valign=top>~/.config/docker</td>
   </tr>
   <tr>
-   <td>/root</td>
+   <td valign=top>/root</td>
    <td>Location of the debian-firefox persistent configuration files on the docker host.</td>
-   <td>~/.config/docker/debian-firefox-latest
+   <td valign=top>~/.config/docker/debian-firefox-latest
   </tr>
  </tbody>
 </table>
@@ -199,7 +199,7 @@ To disable _user namespace_ remapping on a container, include the following flag
     --userns=host
 
 With user namespace disabled the container, which is running as root (0), will also
-be root outside the container.  Therefore, a restricted UID and GID must be supplied.
+be root outside the container.  Therefore, a restricted UID and GID must be specified.
 
 ### Specifying UID and GID  
 Specifying the user that the application should run as is performed by passing the preferred user ID and group ID to the container using the LMSUSER\_UID and LMSUSER\_GID environment variables:
