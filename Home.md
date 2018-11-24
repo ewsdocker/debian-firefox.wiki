@@ -81,7 +81,7 @@ ____
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.1</th>
+      <th>9.5.0</th>
       <th>60.3.0</th>
     </tr>
   </tbody>
