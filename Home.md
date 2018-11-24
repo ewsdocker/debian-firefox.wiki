@@ -1,36 +1,18 @@
-### ewsdocker/debian-firefox:9.5.0  
+### ewsdocker/debian-firefox  
 **Firefox-esr in a Docker image.**  
-
-____  
-<br>  
-<table border=1>
-  <tr>
-    <th>NOTE</th>
-  </tr>
-  <tr>
-    <td>
-      <ul><br><b>ewsdocker/debian-firefox</b> is designed to be used on a Linux system configured to support <b>Docker</b> <i>user namespace</i>s.<br><br>  
-      Refer to <a href="https://github.com/ewsdocker/ewsdocker.github.io/wiki/UserNS-Overview">ewsdocker Containers and Docker User Namespaces</a> for an overview and additional information.
-      </ul> 
-    </td>
-  </tr>
-</table>  
-<br>  
-
-____  
-
+____
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-firefox** !  
 
 ____  
 #### Newest Version.  
 
-<table border=1>
+<table>
   <thead>
     <tr>
       <th>&nbsp;Docker Tag&nbsp;</th>
       <th>&nbsp;Git Version&nbsp;</th>
-      <th>&nbsp;<a style="text-decoration:none;" href="http://www.netsurf-browser.org/">NetSurf</a>&nbsp;</th>
-      <th>&nbsp;debian-kaptain&nbsp;</th>
+      <th>&nbsp;Firefox Version&nbsp;</th>
+      <th>&nbsp;debian-openjre&nbsp;</th>
     </tr>
   </thead>
   <tbody>
@@ -40,14 +22,14 @@ ____
     <tr>
       <th><b>latest</b></th>
       <th>9.5.0</th>
-      <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>60.3.0</th>
+      <th>9.5.9</th>
     </tr>
     <tr>
       <th><b>9.5.0</b></th>
       <th>9.5.0</th>
-      <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>60.3.0</th>
+      <th>9.5.9</th>
     </tr>
     <tr>
       <th colspan=4><br>Edge<br><br></th>
@@ -55,8 +37,8 @@ ____
     <tr>
       <th><b>edge</b></th>
       <th>9.5.1</th>
-      <th>3.8</th>
-      <th>9.5.4-gtk2</th>
+      <th>60.3.0</th>
+      <th>9.5.9</th>
     </tr>
   </tbody>
 </table>  
@@ -64,6 +46,4 @@ ____
 ____  
 **Overview**  
 
-**ewsdocker/debian-firefox** is built upon [ewsdocker/debian-kaptain](https://github.com/ewsdocker/debian-kaptain/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current [NetSurf](http://www.netsurf-browser.org/) in a Docker image.  
-____  
-[NEXT&nbsp;&nbsp;==>  Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)  
+**ewsdocker/debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current Firefox in a Docker image.  
