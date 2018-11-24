@@ -4,7 +4,7 @@ ____
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-firefox** !  
 
 ____  
-#### Newest Version.  
+#### Newest Version  
 
 <table>
   <thead>
@@ -43,7 +43,6 @@ ____
   </tbody>
 </table>  
 
-____  
-**Overview**  
+### Overview  
 
 **ewsdocker/debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current Firefox in a Docker image.  
