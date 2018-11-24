@@ -1,26 +1,25 @@
 **Wiki Pages**  
 
-[Home](https://github.com/ewsdocker/debian-netsurf/wiki)  
+[Home](https://github.com/ewsdocker/debian-firefox/wiki)  
 
-[Quick Start](https://github.com/ewsdocker/debian-netsurf/wiki/QuickStart)  
-[Command-line Interface](https://github.com/ewsdocker/debian-netsurf/wiki/CommandLineInterface)  
-[Docker Tags](https://github.com/ewsdocker/debian-netsurf/wiki/DockerTags)  
+[Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)  
+[Command-line Interface](https://github.com/ewsdocker/debian-firefox/wiki/CommandLineInterface)  
+[Docker Tags](https://github.com/ewsdocker/debian-firefox/wiki/DockerTags)  
 
-[License](https://github.com/ewsdocker/debian-netsurf/wiki/License)  
+[License](https://github.com/ewsdocker/debian-firefox/wiki/License)  
 ____  
 **External Resources**  
 
-[debian-netsurf Web Page](https://ewsdocker.github.io/debian-netsurf/)  
+[debian-firefox Web Page](https://ewsdocker.github.io/debian-firefox/)  
 
-[NetSurf](http://www.netsurf-browser.org/)
+[Firefox](https://www.mozilla.org/en-US/firefox/new/)
 
-[GitHub Source](https://github.com/ewsdocker/debian-netsurf)  
-[Docker Image](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
+[GitHub Source](https://github.com/ewsdocker/debian-firefox)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/debian-firefox/)  
 ____  
 **Other Resources**  
 
-[debian-kaptain](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
-[debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
-[debian-base](https://hub.docker.com/r/ewsdocker/debian-netsurf/)  
+[debian-base-gui](https://hub.docker.com/r/ewsdocker/debian-base-gui/)  
+[debian-base](https://hub.docker.com/r/ewsdocker/debian-base/)  
 
 ____  

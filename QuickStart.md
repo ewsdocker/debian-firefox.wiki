@@ -42,7 +42,7 @@ The following table shows the setting of container value(s):
   <tr>
    <td valign="top">&nbsp;<b>LMSBUILD_VERSION</b>&nbsp;</td>
    <td>&nbsp;(<b>OPTIONAL</b>)<br>
-       &nbsp;&nbsp;set to same value as /usrlocal<br>
+       &nbsp;&nbsp;set to custom version (e.g. - latest)<br>
        &nbsp;&nbsp;(used only for <b>lms-setup</b>)&nbsp;&nbsp;</td>
   </tr>
  </tbody>
@@ -136,7 +136,7 @@ Assuming the values shown above, the following table shows the mapping of the _d
   </tr>
   <tr><td colspan=2>&nbsp;</td></tr>
   <tr>
-    <td >&nbsp;<b>/userbin</b>&nbsp;</td>
+    <td valign=top >&nbsp;<b>/userbin</b>&nbsp;</td>
     <td>
       &nbsp;Maps the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
     </td>
