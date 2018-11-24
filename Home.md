@@ -1,7 +1,7 @@
 ### ewsdocker/debian-firefox  
 **Firefox-esr in a Docker image.**  
 ____
-**Continue to [Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-firefox** !  
+Continue to [Quick Start](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart) to install, customize and run debian-firefox !  
 
 ____  
 #### Newest Version  
