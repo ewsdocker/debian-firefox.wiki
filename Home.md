@@ -90,3 +90,45 @@ ____
 ### Overview  
 
 **ewsdocker/debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current Firefox in a Docker image.  
+
+### Latest vs. Versioned Release
+What is the difference between the _Latest_ and the versioned (e.g. - _9.5.0_) release?
+  
+#### Versioned releases
+_Versioned_ releases, such as _9.5.0_, are assigned a fixed value Docker tag to provide isolation between releases (refer to [Docker Tags](https://github.com/ewsdocker/debian-firefox/wiki/DockerTags)).  
+
+The character of the isolation is determined by the settings in the setup and run scripts (refer to the [Usage](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#usage) and [Mapping run-time resources](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-run-time-resources) sub-sections of [Quick Start 9.5.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)).  Specifically, the provided scripts make the 2 following volume assignments to persist the configuration and workspace folders between different version containers and containers generated from the same version release:  
+
+    -v ~{HOME}/.config/docker/debian-firefox-9.5.0:/root \  
+    -v ~{HOME}/.config/docker/debian-firefox-9.5.0/workspace:/workspace \  
+
+The general form of the persistent container volumes being:  
+
+    -v <docker host configuration folder>-<version>:/root  
+    -v <docker host configuration folder>-<version>/workspace:/workspace  
+
+Naturally, these volumes can be re-assigned in any manner - this is just an explanation of the planned usage.
+
+_Versioned_ releases should be installed and started following the steps in [4. Quick Start 9.5.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned).  
+
+#### Latest releases
+The _Latest_ release is the newest _Versioned_ release (e.g. - _9.5.0_) re-tagged as _Latest_.  
+
+_Latest_ releases are assigned a fixed Docker tag of _latest_ to provide isolation from _Versioned_ releases.  All releases tagged _latest_ share the same configuration and workspace folders.  Specifically, the provided scripts make the 2 following volume assignments to persist the configuration and workspace folders between _latest_ version containers:  
+
+    -v ~{HOME}/.config/docker/debian-firefox-latest:/root \  
+    -v ~{HOME}/.config/docker/debian-firefox-latest/workspace:/workspace \  
+
+The general form of the persistent container volumes being:  
+
+    -v <docker host configuration folder>-latest:/root  
+    -v <docker host configuration folder>-latest/workspace:/workspace  
+
+#### Suggested use  
+The _latest_ release is easiest to use. However, this gives absolutely no isolation between the currently installed _latest_ version and newly created _latest_ versions. Upgrading to a newer _latest_ version will also upgrade the _latest_ folder contents, and may make it impossible to go back after testing.  
+
+A simple solution would be to utilize the _Versioned_ release to perform isolated testing of the new version of the container before committing to an update to the _Latest_ release.   
+
+
+
+
