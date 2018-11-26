@@ -6,6 +6,10 @@ ____
    * [debian-firefox](https://github.com/ewsdocker/debian-firefox/wiki/)  
       * [Newest Version](https://github.com/ewsdocker/debian-firefox/wiki/Home#newest-version)
       * [Overview](https://github.com/ewsdocker/debian-firefox/wiki/Home#overview)  
+      * [Latest vs Versioned Release](https://github.com/ewsdocker/debian-firefox/wiki/Home#latest-vs-versioned-release)  
+         * [Versioned releases](https://github.com/ewsdocker/debian-firefox/wiki/Home#versioned-releases)  
+         * [Latest releases](https://github.com/ewsdocker/debian-firefox/wiki/Home#latest-releases) 
+         * [Suggested use](https://github.com/ewsdocker/debian-firefox/wiki/Home#suggested-use)  
 
 
    * [Quick Start - latest release](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)
@@ -91,7 +95,7 @@ ____
 
 **ewsdocker/debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current Firefox in a Docker image.  
 
-### Latest vs. Versioned Release
+### Latest vs Versioned Release
 What is the difference between the _Latest_ and the versioned (e.g. - _9.5.0_) release?
   
 #### Versioned releases
