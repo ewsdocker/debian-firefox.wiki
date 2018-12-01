@@ -28,11 +28,73 @@ optional step (clean up the **docker images**):
 
     docker rmi ewsdocker/debian-firefox:edge  
 
-#### Running debian-firefox
-
-To create and run the container, run **Firefox (9.5.1)** from the _Graphics_ category of any desktop menu, or the following should work from the command-line:
+#### Running debian-firefox  
+To create and run the container, select **Firefox (9.5.1)** from the _Graphics_ category of any desktop menu, or the following should work from the command-line:
 
     ~/.local/bin/debian-firefox-9.5.1 &&
 
 </ul>  
 
+### Flashplayer Support  
+Flashplayer support is available starting with the _9.5.1_ release.
+
+<ul>  
+
+#### Background  
+The Adobe Flashplayer is no longer shipped with Debian 9.  The [FlashPlayer](https://wiki.debian.org/FlashPlayer) page on [Debian Wiki](https://wiki.debian.org) states:
+<ul>
+  "...Flash will be EOL at the end of 2020 so you should migrate any use of Flash to HTML5 as soon as possible."  
+  
+</ul>  
+
+#### Installing Adobe Flashplayer Plugin  
+The following manual post-installation procedure for Firefox installs the latest Adobe Flashplayer plugin.  This procedure can only be performed after the initial Firefox startup, or Firefox will delete the plugin.
+
+<ol>
+  <li>
+    Start the Firefox container and let the browser complete the startup.
+  </li>
+  
+  <li>
+    Execute a console terminal and enter the following command:
+    
+    docker exec -it debian-firefox-9.5.1 /bin/bash
+
+    to bring up a _bash_ console prompt inside the Firefox container.
+    
+  </li>
+  
+  <li>
+    Enter the following command to install the Flashplayer plugin:
+    
+    lmsInstallFlash
+
+  </li>
+  
+  <li>
+    After the installation completes, exit the Firefox container (this will automatically close the console terminal).
+  </li>
+  
+  <li>
+    Start the Firefox container and enter the following command in the browser's menu bar  
+    
+    about:addons  
+  </li>
+
+  <li>
+   On the Add-ons page, locate <b>Shockwave Flash</b> and change the setting on the right from 
+    
+    Ask to Activate 
+    
+   to
+    
+     Activate Always
+  </li>
+</ol>
+
+#### Adobe Software Licensing Agreement
+The [Personal Computer Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf) is available as part of the [Adobe Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf), available at:
+
+    https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf
+
+</ul>  
