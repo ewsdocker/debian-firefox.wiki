@@ -28,6 +28,8 @@ optional step (clean up the **docker images**):
 
     docker rmi ewsdocker/debian-firefox:edge  
 
+#### Running debian-firefox
+
 To create and run the container, run **Firefox (9.5.1)** from the _Graphics_ category of any desktop menu, or the following should work from the command-line:
 
     ~/.local/bin/debian-firefox-9.5.1 &&
