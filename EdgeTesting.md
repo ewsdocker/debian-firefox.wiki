@@ -46,9 +46,10 @@ The Adobe Flashplayer is no longer shipped with Debian 9.  The [FlashPlayer](htt
   "...Flash will be EOL at the end of 2020 so you should migrate any use of Flash to HTML5 as soon as possible."  
   
 </ul>  
+That's nice, but it doesn't help the user's of a browser landing on web page loaded with Flash videos and a browser that doesn't support the medium.  
 
 #### Installing Adobe Flashplayer Plugin  
-The following manual post-installation procedure for Firefox installs the latest Adobe Flashplayer plugin.  This procedure can only be performed after the initial Firefox startup, or Firefox will delete the plugin.
+The following post-installation procedure for Firefox installs the latest Adobe Flashplayer plugin.  This procedure can only be performed after the initial Firefox startup, or Firefox will delete the plugin.
 
 <ol>
   <li>
@@ -90,10 +91,38 @@ The following manual post-installation procedure for Firefox installs the latest
     
      Activate Always
   </li>
+  
+  <li>  
+  
+   Navigate to the [Adobe Flashplayer test page](http://get.adobe.com/flashplayer/about/).  If the animation at the top of the page is acceptable, the installation is complete. If, however, it is choppy or looks like a slide show, the following steps may help.  
+  </li>
+
+  <li>
+    Enter the following command in the browser's menu bar
+    
+    about:preferences
+   
+  </li>
+
+  <li>
+    Scroll down to the section labelled Performance and un-check the following 2 boxes:  
+    
+    User recommended performance settings  
+    Use hardware acceleration when available  
+
+  </li>
 </ol>
 
+#### Updating Flashplayer  
+Re-running the steps in [Installing Adobe Flashplayer Plugin](EdgeTesting#installing-adobe-flashplayer-plugin), above, will upgrade the plugin to the latest release, if there is one.
+
+#### Known issues
+The Flashplayer is not stable and the video has a tendency to jitter from time-to-time, becoming more of a slide show than full motion video.  
+
+Problems with audio have been solved (maybe!).
+
 #### Adobe Software Licensing Agreement
-The [Personal Computer Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf) is available as part of the [Adobe Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf), available at:
+The [Personal Computer Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf) is available as part of the [Adobe Software Licensing Agreement](https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf), from:
 
     https://wwwimages2.adobe.com/www.adobe.com/content/dam/acom/en/legal/licenses-terms/pdf/PlatformClients_PC_WWEULA-en_US-20150407_1357.pdf
 
