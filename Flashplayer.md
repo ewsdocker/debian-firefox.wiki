@@ -83,10 +83,12 @@ Re-running the steps in [Installing Adobe Flashplayer Plugin](EdgeTesting#instal
 Remember this is still "bleeding-edge", so some problems have not been resolved yet, and those that have been resolved in today's EDGE (0r _9.5.1_) version might be back in tomorrow's version.  
 
 <ul>  
-
-The Flashplayer is not stable and the video has a tendency to jitter and get choppy from time-to-time.  
-
-Problems with audio have been solved (maybe!).  
+ <li>
+  The Flashplayer is not stable and the video has a tendency to jitter and get choppy from time-to-time.  
+  </li>  
+  <li>
+   Problems with audio have been solved (maybe!).  
+  </li>
 </ul>  
 
 #### Adobe Software Licensing Agreement
