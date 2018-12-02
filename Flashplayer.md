@@ -1,6 +1,13 @@
 ### Flashplayer Support  
 Flashplayer support is available starting with the _9.5.1_ release.  
 
+   * **Table of Contents**
+      * [Background](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer#background)  
+      * [Installing Adobe Flashplayer Plugin](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer#installing-adobe-flashplayer-plugin)  
+      * [Updating Flashplayer](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer#updating-flashplayer)  
+      * [Known issues](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer#known-issues)  
+      * [Adobe Software Licensing Agreement](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer#adobe-software-licensing-agreement)  
+
 #### Background  
 The Adobe Flashplayer is no longer shipped with Debian 9.  The [FlashPlayer](https://wiki.debian.org/FlashPlayer) page on [Debian Wiki](https://wiki.debian.org) states:
 <ul>
