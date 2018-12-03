@@ -64,8 +64,23 @@ The following post-installation procedure for Firefox installs the latest Adobe 
   
   <li>  
   
-   Navigate to the [Adobe Flashplayer test page](http://get.adobe.com/flashplayer/about/).  If the animation at the top of the page is acceptable, the installation is complete. If, however, video is unstable, the following steps may help.  
+   Navigate to the [Flash Video Example Test page](http://www.dhs.state.il.us/accessibility/tests/flash/video.html).
+ <ol type="A" start="1">
+  <li>
+   Place the mouse over the video and right click;
   </li>
+  <li>
+   Select the **settings** menu item;
+  </li>
+  <li>
+   Select the display (leftmost) icon at the bottom of the pop-up;
+  </li>
+  <li>
+   Uncheck the **Enable hardware accelleration** check box.
+  </li>
+
+ </ol>
+ </li>
 
   <li>
     Enter the following command in the browser's menu bar
@@ -75,7 +90,7 @@ The following post-installation procedure for Firefox installs the latest Adobe 
   </li>
 
   <li>
-    Scroll down to the section labelled Performance and un-check the following 2 boxes:  
+   Scroll down to the section labelled Performance and un-check the following 2 boxes:  
     
     User recommended performance settings  
     Use hardware acceleration when available  
