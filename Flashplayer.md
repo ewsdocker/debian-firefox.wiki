@@ -109,7 +109,8 @@ Remember this is still "bleeding-edge", so some problems have not been resolved 
 
 <ul>  
  <li>
-  The Flashplayer is not stable and the video has a tendency to jitter and get choppy from time-to-time after being installed, but smooths out over time.
+  The Flashplayer is not stable and the video has a tendency to jitter and get choppy from time-to-time after being installed. 
+  <ul><li>Seems to smooth out over time.</li></ul>
   </li>  
   <li>
    Problems with audio have been solved (maybe!).  
