@@ -70,13 +70,13 @@ The following post-installation procedure for Firefox installs the latest Adobe 
    Place the mouse over the video and right click;
   </li>
   <li>
-   Select the **settings** menu item;
+   Select the <b>settings</b> menu item;
   </li>
   <li>
    Select the display (leftmost) icon at the bottom of the pop-up;
   </li>
   <li>
-   Uncheck the **Enable hardware accelleration** check box.
+   Uncheck the <b>Enable hardware accelleration</b> check box.
   </li>
 
  </ol>
