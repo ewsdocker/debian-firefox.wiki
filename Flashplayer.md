@@ -67,16 +67,19 @@ The following post-installation procedure for Firefox installs the latest Adobe 
    Navigate to the [Flash Video Example Test page](http://www.dhs.state.il.us/accessibility/tests/flash/video.html).
  <ol type="A" start="1">
   <li>
-   Place the mouse over the video and right click;
+   Select the <b>menu</b> icon at the bottom right of the flash player;
   </li>
   <li>
    Select the <b>settings</b> menu item;
   </li>
   <li>
-   Select the display (leftmost) icon at the bottom of the pop-up;
+   Select the <b>display</b> (leftmost) icon at the bottom of the pop-up;
   </li>
   <li>
-   Uncheck the <b>Enable hardware accelleration</b> check box.
+   Uncheck the <b>Enable hardware accelleration</b> check box;
+  </li>
+  <li>
+   Close the pop-up box.
   </li>
 
  </ol>
@@ -84,16 +87,16 @@ The following post-installation procedure for Firefox installs the latest Adobe 
 
   <li>
     Enter the following command in the browser's menu bar
-    
+
     about:preferences
-   
+
   </li>
 
   <li>
-   Scroll down to the section labelled Performance and un-check the following 2 boxes:  
-    
-    User recommended performance settings  
-    Use hardware acceleration when available  
+   Scroll down to the section labelled <b>Performance</b> and un-check the following 2 boxes:  
+
+    User recommended performance settings
+    Use hardware acceleration when available
 
   </li>
 </ol>
