@@ -67,10 +67,10 @@ The following post-installation procedure for Firefox installs the latest Adobe 
    Navigate to the [Flash Video Example Test page](http://www.dhs.state.il.us/accessibility/tests/flash/video.html).
  <ol type="A" start="1">
   <li>
-   Select the <b>menu</b> icon at the bottom right of the flash player;
+   Right click on the flash player video surface;
   </li>
   <li>
-   Select the <b>settings</b> menu item;
+   Select the <b>settings</b> item on the drop-down menu;
   </li>
   <li>
    Select the <b>display</b> (leftmost) icon at the bottom of the pop-up;
