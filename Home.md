@@ -101,19 +101,6 @@ ____
       <th>9.5.2</th>
       <th>63.0.3</th>
     </tr>
-    <tr>
-      <th colspan=3><br>History<br><br></th>
-    </tr>
-    <tr>
-      <th><b>9.5.1</b></th>
-      <th>9.5.1</th>
-      <th>62.0.3</th>
-    </tr>
-    <tr>
-      <th><b>9.5.0</b></th>
-      <th>9.5.0</th>
-      <th>60.0.3</th>
-    </tr>
   </tbody>
 </table>  
 
