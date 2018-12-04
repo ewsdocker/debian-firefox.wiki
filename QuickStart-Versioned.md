@@ -2,11 +2,11 @@
 The information on this page has been designed to get the debian-firefox:<version> container built as quickly as possible.  
   
    * **Table of Contents**
-      * [Installing debian-firefox 9.5.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#installing-debian-firefox)
+      * [Installing debian-firefox 9.5.1](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#installing-debian-firefox)
          * [Usage](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#usage)
          * [Environment Variables](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#environment-variables)
          * [Data Volumes](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#data-volumes)
-      * [Running debian-firefox 9.5.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#running-debian-firefox)
+      * [Running debian-firefox 9.5.1](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#running-debian-firefox)
          * [Mapping run-time resources](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-run-time-resources)  
             * [Mapping Data Volumes](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-data-volumes)  
          * [Persistence](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#persistence)
@@ -23,16 +23,16 @@ ____
 **NOTE**: The Docker command provided in this quick start is given as an example
 and parameters should be adjusted to your need.
 
-Install the debian-firefox:9.5.0 docker container and configure the docker host with the following command:  
+Install the debian-firefox:9.5.1 docker container and configure the docker host with the following command:  
 
     docker run --rm \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-firefox-9.5.0:/root \
-               --name=debian-firefox-9.5.0-setup \
-          ewsdocker/debian-firefox:9.5.0 lms-setup  
+               -v ${HOME}/.config/docker/debian-firefox-9.5.1:/root \
+               --name=debian-firefox-9.5.1-setup \
+          ewsdocker/debian-firefox:9.5.1 lms-setup  
   
 The install script (above) should **only** be run once after installing a **new** debian-firefox docker container.  
 ## Usage
@@ -109,7 +109,7 @@ After running the above command script, and using the settings indicated, the do
 
  - the user-defined executable scripts have been copied to ~/bin;  
  - the application desktop file(s) have been copied to ~/.local/share/applications, and are availablie in any _task bar_ menu;  
- - the associated debian-firefox-**9.5.0** executable script (shown below) will be found in ~/.local/bin, and _should_ be customized with proper local volume names.   
+ - the associated debian-firefox-**9.5.1** executable script (shown below) will be found in ~/.local/bin, and _should_ be customized with proper local volume names.   
 
 Start the debian-firefox docker container with the following command:
 
@@ -120,11 +120,11 @@ Start the debian-firefox docker container with the following command:
                -v /etc/localtime:/etc/localtime:ro \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-               -v ${HOME}/.config/docker/debian-firefox-9.5.0:/root \
-               -v ${HOME}/.config/docker/debian-firefox-9.5.0/workspace:/workspace \
+               -v ${HOME}/.config/docker/debian-firefox-9.5.1:/root \
+               -v ${HOME}/.config/docker/debian-firefox-9.5.1/workspace:/workspace \
                -v ${HOME}/Downloads:/Downloads \
-               --name=debian-firefox-9.5.0 \
-           ewsdocker/debian-firefox:9.5.0  
+               --name=debian-firefox-9.5.1 \
+           ewsdocker/debian-firefox:9.5.1  
 
 ## Mapping run-time resources  
 
@@ -173,9 +173,9 @@ Assuming the values shown above, the following table shows the mapping of the _d
 
 In order to persist the Firefox application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
 
-    -v ${HOME}/.config/docker/debian-firefox-9.5.0:/root  
+    -v ${HOME}/.config/docker/debian-firefox-9.5.1:/root  
 
-Since the information is stored in the docker _container_ /root directory, this statement maps the user's ~/.config/docker/debian-firefox-9.5.0 docker _host_ directory to the /root directory in the docker _container_.  
+Since the information is stored in the docker _container_ /root directory, this statement maps the user's ~/.config/docker/debian-firefox-9.5.1 docker _host_ directory to the /root directory in the docker _container_.  
 
 ### Timestamps  
 

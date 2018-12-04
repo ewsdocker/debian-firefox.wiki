@@ -105,7 +105,7 @@ The following post-installation procedure for Firefox installs the latest Adobe 
 Re-running the steps in [Installing Adobe Flashplayer Plugin](EdgeTesting#installing-adobe-flashplayer-plugin), above, will upgrade the plugin to the latest release, if there is one.
 
 #### Known issues  
-Remember this is still "bleeding-edge", so some problems have not been resolved yet, and those that have been resolved in today's EDGE (0r _9.5.1_) version might be back in tomorrow's version.  
+Remember this is still "bleeding-edge", so some problems have not been resolved yet, and those that have been resolved in today's EDGE (or _9.5.2_) version might be back in tomorrow's version.  
 
 <ul>  
  <li>
