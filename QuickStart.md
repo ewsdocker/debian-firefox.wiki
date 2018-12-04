@@ -219,8 +219,7 @@ With user namespace disabled the container, which is running as root (0), will a
 be root outside the container.  Therefore, a restricted UID and GID must be specified.
 
 ### Specifying UID and GID  
-Specifying the user that the application should run as is performed by passing the preferred user ID and group ID to the container using the LMSUSER\_UID and LMSUSER\_GID environment variables:
+The user that the application should run as can be specified by passing the preferred user ID and group ID to the container using the --user option of the docker run command:
 
-    -e LMSUSER_UID=1000 \
-    -e LMSUSER_GID=1000 \
+    --user=$(id -u):$(id -g)
 

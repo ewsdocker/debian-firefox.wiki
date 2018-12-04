@@ -1,5 +1,5 @@
 ### ewsdocker/debian-firefox  
-**Firefox-esr in a Docker image.**  
+**Firefox in a Docker image.**  
 ____
 ## Table of Contents
 
