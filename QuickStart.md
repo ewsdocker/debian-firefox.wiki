@@ -219,7 +219,8 @@ With user namespace disabled the container, which is running as root (0), will a
 be root outside the container.  Therefore, a restricted UID and GID must be specified.
 
 ### Specifying UID and GID  
-The user that the application should run as can be specified by passing the preferred user ID and group ID to the container using the --user option of the docker run command:
+The user that the application should run as can be specified by passing the preferred user ID and group ID to the container using the _--user_ option of the docker run command.
 
     --user=$(id -u):$(id -g)
 
+will pass the user and group id of the user starting the container.
