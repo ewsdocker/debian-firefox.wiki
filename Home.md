@@ -1,5 +1,5 @@
 ### ewsdocker/debian-firefox  
-**Firefox 63.0.3 in a Docker image.**  
+**Firefox 64.0 in a Docker image.**  
 ____
 ## Table of Contents
 
@@ -86,12 +86,12 @@ ____
     <tr>
       <th><b>latest</b></th>
       <th>9.5.3</th>
-      <th>63.0.3</th>
+      <th>64.0</th>
     </tr>
     <tr>
       <th><b>9.5.3</b></th>
       <th>9.5.3</th>
-      <th>63.0.3</th>
+      <th>64.0</th>
     </tr>
     <tr>
       <th colspan=3><br>Edge<br><br></th>
@@ -99,7 +99,7 @@ ____
     <tr>
       <th><b>edge</b></th>
       <th>9.5.4</th>
-      <th>64.0.3</th>
+      <th>64.0</th>
     </tr>
   </tbody>
 </table>  

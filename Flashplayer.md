@@ -16,7 +16,10 @@ The Adobe Flashplayer is no longer shipped with Debian 9.  The [FlashPlayer](htt
 </ul>  
 Of course, that message is to the web site developer, not the browser user.  Until the developer stops using Flash, browsers should support it.
 
-The _9.5.1_ release, based upon Firefox 62.0.3, provides optional support for the latest Adobe Flashplayer release.  _9.5.2_ will be based upon Firefox 63.0.3.  _9.5.3_ will add support for alternative Flash players on Firefox 64.0.3.
+The _9.5.1_ release, based upon Firefox 62.0.3, provides optional support for the latest Adobe Flashplayer release,  
+_9.5.2_ is based upon Firefox 64.0,  
+_9.5.3_ adds support for Firefox 64.0, and
+_9.5.4_ will support alternative Flash players on Firefox 64.0.
 
 #### Installing Adobe Flashplayer Plugin  
 The following post-installation procedure for Firefox installs the latest Adobe Flashplayer plugin.  This procedure can only be performed after the initial Firefox startup, or Firefox will delete the plugin.
