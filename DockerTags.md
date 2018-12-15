@@ -20,24 +20,30 @@ The following table shows the relationship between the Docker Tag, GitHub Tag, F
     <tr><th colspan=4><br>Newest Version<br><br></th></tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.2</th>
+      <th>9.5.3</th>
       <th>63.0.3</th>
       <th>9.5.9-gtk3</th>
     </tr>
     <tr>
-      <th><b>9.5.2</b></th>
-      <th>9.5.2</th>
+      <th><b>9.5.3</b></th>
+      <th>9.5.3</th>
       <th>63.0.3</th>
       <th>9.5.9-gtk3</th>
     </tr>
     <tr><th colspan=4><br>Edge Development<br><br></th></tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.3</th>
-      <th>64.0.3</th>
+      <th>9.5.4</th>
+      <th>64.0</th>
       <th>9.5.9-gtk3</th>
     </tr>
     <tr><th colspan=4><br>History<br><br></th></tr>
+    <tr>
+      <th><b>9.5.3</b></th>
+      <th>9.5.3</th>
+      <th>63.0.3</th>
+      <th>9.5.9-gtk3</th>
+    </tr>
     <tr>
       <th><b>9.5.2</b></th>
       <th>9.5.2</th>
