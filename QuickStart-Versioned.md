@@ -1,5 +1,5 @@
-## Quick Start - Versioned
-The information on this page has been designed to get the debian-firefox:<version> container built as quickly as possible.  
+## Quick Start - debian-firefox:9.5.3  
+The information on this page has been designed to get the debian-firefox:9.5.3 container built as quickly as possible.  
   
    * **Table of Contents**
       * [Installing debian-firefox ](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#installing-debian-firefox)
