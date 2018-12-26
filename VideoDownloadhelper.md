@@ -3,7 +3,7 @@ Video Downloadhelper support is available starting with the _9.5.1_ release.
 
    * **Table of Contents**
       * [Overview](https://github.com/ewsdocker/debian-firefox/wiki/VideoDownloadhelper#overview)  
-      * [Video DownloadHelper - An example](https://github.com/ewsdocker/debian-firefox/wiki/VideoDownloadhelper#videodownloadhelper---an-example)  
+      * [Video DownloadHelper - An example](https://github.com/ewsdocker/debian-firefox/wiki/VideoDownloadhelper#video-downloadhelper---an-example)  
 
 ____  
 ### Overview  
