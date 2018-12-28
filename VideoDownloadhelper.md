@@ -1,5 +1,5 @@
-## Video DownloadHelper  
-Video Downloadhelper support is available starting with the _9.5.1_ release.  
+## Add-on Helper Applications  
+Installing Firefox add-on external helper programs.  
 
    * **Table of Contents**
       * [Overview](https://github.com/ewsdocker/debian-firefox/wiki/VideoDownloadhelper#overview)  
