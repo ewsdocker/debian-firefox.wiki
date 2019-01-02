@@ -3,7 +3,7 @@
 [Home](https://github.com/ewsdocker/debian-firefox/wiki)  
 
 [Quick Start Latest](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart)  
-[Quick Start 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)  
+[Quick Start 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)  
 [Command-line Interface](https://github.com/ewsdocker/debian-firefox/wiki/CommandLineInterface)  
 [Edge Testing](https://github.com/ewsdocker/debian-firefox/wiki/EdgeTesting)  
 [Flashplayer Support](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer)  

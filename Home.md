@@ -29,12 +29,12 @@ ____
             * [Specifying UID and GID](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart#specifying-uid-and-gid)  
 
 
-   * [Quick Start - 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)
-      * [Installing debian-firefox 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#installing-debian-firefox)
+   * [Quick Start - 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)
+      * [Installing debian-firefox 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#installing-debian-firefox)
          * [Usage](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#usage)
          * [Environment Variables](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#environment-variables)
          * [Data Volumes](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#data-volumes)
-      * [Running debian-firefox 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#running-debian-firefox)
+      * [Running debian-firefox 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#running-debian-firefox)
          * [Mapping run-time resources](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-run-time-resources)  
             * [Mapping Data Volumes](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-data-volumes)  
          * [Persistence](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#persistence)
@@ -52,7 +52,7 @@ ____
 
    * [Bleeding-edge Testing ](https://github.com/ewsdocker/debian-firefox/wiki/EdgeTesting#bleeding-edge-testing)  
       * [Download and Re-tag](https://github.com/ewsdocker/debian-firefox/wiki/EdgeTesting#download-and-re-tag)
-      * [Running debian-firefox:9.5.4](https://github.com/ewsdocker/debian-firefox/wiki/EdgeTesting#running-debian-firefox)
+      * [Running debian-firefox:9.6.1](https://github.com/ewsdocker/debian-firefox/wiki/EdgeTesting#running-debian-firefox)
    
 
    * [Flashplayer Support](https://github.com/ewsdocker/debian-firefox/wiki/Flashplayer)
@@ -90,12 +90,12 @@ ____
     </tr>
     <tr>
       <th><b>latest</b></th>
-      <th>9.5.3</th>
+      <th>9.6.0</th>
       <th>64.0</th>
     </tr>
     <tr>
-      <th><b>9.5.3</b></th>
-      <th>9.5.3</th>
+      <th><b>9.6.0</b></th>
+      <th>9.6.0</th>
       <th>64.0</th>
     </tr>
     <tr>
@@ -103,7 +103,7 @@ ____
     </tr>
     <tr>
       <th><b>edge</b></th>
-      <th>9.5.4</th>
+      <th>9.6.1</th>
       <th>64.0</th>
     </tr>
   </tbody>
@@ -114,15 +114,15 @@ ____
 **ewsdocker/debian-firefox** is built upon [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki), which is built upon [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki), and provides the current Firefox in a Docker image.  
 
 ### Latest vs Versioned Release
-What is the difference between the _Latest_ and the versioned (e.g. - _9.5.3_) release?
+What is the difference between the _Latest_ and the versioned (e.g. - _9.6.0_) release?
   
 #### Versioned releases
-_Versioned_ releases, such as _9.5.3_, are assigned a fixed value Docker tag to provide isolation between releases (refer to [Docker Tags](https://github.com/ewsdocker/debian-firefox/wiki/DockerTags)).  
+_Versioned_ releases, such as _9.6.0_, are assigned a fixed value Docker tag to provide isolation between releases (refer to [Docker Tags](https://github.com/ewsdocker/debian-firefox/wiki/DockerTags)).  
 
-The character of the isolation is determined by the settings in the setup and run scripts (refer to the [Usage](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#usage) and [Mapping run-time resources](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-run-time-resources) sub-sections of [Quick Start 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)).  Specifically, the provided scripts make the 2 following volume assignments to persist the configuration and workspace folders between different version containers and containers generated from the same version release:  
+The character of the isolation is determined by the settings in the setup and run scripts (refer to the [Usage](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#usage) and [Mapping run-time resources](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned#mapping-run-time-resources) sub-sections of [Quick Start 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned)).  Specifically, the provided scripts make the 2 following volume assignments to persist the configuration and workspace folders between different version containers and containers generated from the same version release:  
 
-    -v ~{HOME}/.config/docker/debian-firefox-9.5.3:/root \  
-    -v ~{HOME}/.config/docker/debian-firefox-9.5.3/workspace:/workspace \  
+    -v ~{HOME}/.config/docker/debian-firefox-9.6.0:/root \  
+    -v ~{HOME}/.config/docker/debian-firefox-9.6.0/workspace:/workspace \  
 
 The general form of the persistent container volumes being:  
 
@@ -131,10 +131,10 @@ The general form of the persistent container volumes being:
 
 Naturally, these volumes can be re-assigned in any manner - this is just an explanation of the planned usage.
 
-_Versioned_ releases should be installed and started following the steps in [4. Quick Start 9.5.3](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned).  
+_Versioned_ releases should be installed and started following the steps in [4. Quick Start 9.6.0](https://github.com/ewsdocker/debian-firefox/wiki/QuickStart-Versioned).  
 
 #### Latest releases
-The _Latest_ release is the newest _Versioned_ release (e.g. - _9.5.3_) re-tagged as _Latest_.  
+The _Latest_ release is the newest _Versioned_ release (e.g. - _9.6.0_) re-tagged as _Latest_.  
 
 _Latest_ releases are assigned a fixed Docker tag of _latest_ to provide isolation from _Versioned_ releases.  All releases tagged _latest_ share the same configuration and workspace folders.  Specifically, the provided scripts make the 2 following volume assignments to persist the configuration and workspace folders between _latest_ version containers:  
 

@@ -19,7 +19,6 @@ Of course, that message is to the web site developer, not the browser user.  Unt
 The _9.5.1_ release, based upon Firefox 62.0.3, provides optional support for the latest Adobe Flashplayer release,  
 _9.5.2_ is based upon Firefox 64.0,  
 _9.5.3_ adds support for Firefox 64.0, and
-_9.5.4_ will support alternative Flash players on Firefox 64.0.
 
 #### Installing Adobe Flashplayer Plugin  
 The following post-installation procedure for Firefox installs the latest Adobe Flashplayer plugin.  This procedure can only be performed after the initial Firefox startup, or Firefox will delete the plugin.
@@ -32,7 +31,7 @@ The following post-installation procedure for Firefox installs the latest Adobe 
   <li>
     Execute a console terminal and enter the following command:
     
-    docker exec -it debian-firefox-9.5.3 /bin/bash
+    docker exec -it debian-firefox-9.6.0 /bin/bash
 
    to bring up a _bash_ console prompt inside the Firefox container.
     
