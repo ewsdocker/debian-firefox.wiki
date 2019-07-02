@@ -35,7 +35,7 @@ The following steps will help to install the latest version of the Video Downloa
  </li>  
 
  <li>
-  From the docker host console, enter the docker exec command to connect to the debian-firefox-latest  container with interactive bash environment:
+  From the docker host console, enter the docker exec command to connect to the running debian-firefox-latest container with the interactive console bash environmentj (-it) option:
  
     docker exec -it debian-firefox-latest /bin/bash  
 
