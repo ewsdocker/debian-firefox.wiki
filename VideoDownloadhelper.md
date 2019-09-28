@@ -44,7 +44,7 @@ The following steps will help to install the latest version of the Video Downloa
  <li>
   At the console prompt within the debian-firefox container (#), paste the download command from step 3, above, into the docker container console. It should be something like:  
 
-    wget https://github.com/mi-g/vdhcoapp/releases/download/v1.2.4/net.downloadhelper.coapp-1.2.4-1_amd64.tar.gz  
+    wget https://github.com/mi-g/vdhcoapp/releases/download/v1.3.0/net.downloadhelper.coapp-1.3.0-1_amd64.tar.gz  
    
  </li>
  <li>  
