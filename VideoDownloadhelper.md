@@ -50,8 +50,8 @@ The following steps will help to install the latest version of the Video Downloa
  <li>  
   When the download completes, execute the following commands on the container console:  
 
-    tar xf net.downloadhelper.coapp-1.2.4-1_amd64.tar.gz -C /usr/local  
-    /usr/local/net.downloadhelper.coapp-1.2.4/bin/net.downloadhelper.coapp-linux-64 install --system  
+    tar xf net.downloadhelper.coapp-1.3.0-1_amd64.tar.gz -C /usr/local  
+    /usr/local/net.downloadhelper.coapp-1.3.0/bin/net.downloadhelper.coapp-linux-64 install --system  
 
  </li>  
 
